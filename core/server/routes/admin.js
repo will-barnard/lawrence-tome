@@ -120,6 +120,16 @@ adminRouter.get('/api/admin/pages/:id/revisions', async (req, res, next) => {
   } catch (err) { next(err); }
 });
 
+// editor-preview patch: one old version, so the editor can load it into the
+// preview for checking before anything is saved.
+adminRouter.get('/api/admin/pages/:id/revisions/:rev', async (req, res, next) => {
+  try {
+    const rev = (await query('SELECT snapshot FROM page_revisions WHERE id = $1 AND page_id = $2', [Number(req.params.rev), Number(req.params.id)])).rows[0];
+    if (!rev) return res.status(404).json({ error: 'Revision not found' });
+    res.json(rev.snapshot);
+  } catch (err) { next(err); }
+});
+
 adminRouter.post('/api/admin/pages/:id/revisions/:rev/restore', async (req, res, next) => {
   try {
     const id = Number(req.params.id);

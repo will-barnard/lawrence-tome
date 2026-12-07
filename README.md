@@ -131,3 +131,29 @@ until one exists.
 Not built; `site/server/commerce.js` holds the routes (501) and the decisions
 already made (hosted Checkout, raw-body webhook, price IDs edited in the
 admin). No tables yet, on purpose.
+
+## Core patches
+
+`core/` is site-press's shared CMS (0.2.0). This repo carries two marked
+patches on top of it — search for `site-ext patch` / `editor-preview patch`.
+Keep them when upgrading core, or better, move them into site-press so every
+client site gets them.
+
+- **site-ext** — lets `site/` add server code: `core/server/site-ext.js`
+  (new) loads `site/server/index.js`; `core/server/index.js` mounts it before
+  the `/api` 404; `core/server/db.js` also runs `site/server/migrations/*.sql`
+  (recorded as `site/<file>`); `core/client/admin/AdminRoot.vue` adds nav
+  sections from `site/admin/index.js`.
+- **editor-preview** — split-screen page editor with a live preview:
+  - `core/client/admin/PageEditor.vue` (rewritten): sections on the left, the
+    real page in an iframe on the right (desktop/phone), click a section in
+    the preview to edit it, unsaved-changes guard, Cmd/Ctrl+S.
+  - `core/client/pages/PublicPage.vue`: with `?live=1` inside a same-origin
+    iframe it renders whatever the editor posts, and makes links/forms inert.
+  - `core/client/admin/FieldInput.vue`: shows field hints; long lists fold to
+    one-line summaries.
+  - `core/server/routes/admin.js`: `GET /api/admin/pages/:id/revisions/:rev`,
+    so History loads an old version into the preview instead of saving it.
+  - Behaviour fix: a live page has no "Save draft" any more. Core keeps one
+    status per page, so saving a live page as a draft took it off the site;
+    unpublishing is now its own confirmed action.
