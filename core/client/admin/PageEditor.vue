@@ -49,10 +49,14 @@ const paneSize = ref({ w: 800, h: 600 });
 const previewSrc = computed(() => `${saved.value.path}?preview=1&live=1`);
 // Desktop renders at a real desktop width and is scaled down to fit, so the
 // site's own breakpoints show the desktop layout instead of the tablet one.
+// The iframe is absolutely positioned so its (scaled-up) height can never
+// feed back into the pane's size — otherwise pane grows → observer fires →
+// iframe grows → pane grows, a resize loop that makes the editor flicker.
 const frameStyle = computed(() => {
   const width = device.value === 'desktop' ? 1280 : 390;
   const scale = Math.min(1, paneSize.value.w / width);
-  return { width: `${width}px`, height: `${paneSize.value.h / scale}px`, transform: `scale(${scale})` };
+  const left = Math.max(0, (paneSize.value.w - width * scale) / 2);
+  return { width: `${width}px`, height: `${paneSize.value.h / scale}px`, left: `${left}px`, transform: `scale(${scale})` };
 });
 
 let sendTimer = null;
@@ -76,13 +80,17 @@ function onMessage(e) {
 watch(page, sendPreview, { deep: true });
 
 // ── sections ────────────────────────────────────────────────────────────
-const cards = ref([]);
+// Plain (non-reactive) on purpose: the template's function ref writes here on
+// every render, and writing into reactive state from a render re-triggers
+// the render — an endless loop that makes the editor flicker.
+const cards = [];
+function setCard(i, el) { cards[i] = el; }
 async function select(i, { fromPreview = false } = {}) {
   openIdx.value = openIdx.value === i && !fromPreview ? null : i;
   if (fromPreview) tab.value = 'edit';
   await nextTick();
   if (openIdx.value != null) {
-    cards.value[i]?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    cards[i]?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     focusPreview(i, !fromPreview);
   }
 }
@@ -183,7 +191,10 @@ onMounted(async () => {
   });
   try { await load(); } catch (e) { error.value = e.message; return; }
   await nextTick();
-  ro = new ResizeObserver(([entry]) => { paneSize.value = { w: entry.contentRect.width, h: entry.contentRect.height }; });
+  ro = new ResizeObserver(([entry]) => {
+    const { width: w, height: h } = entry.contentRect;
+    if (Math.abs(w - paneSize.value.w) > 0.5 || Math.abs(h - paneSize.value.h) > 0.5) paneSize.value = { w, h };
+  });
   if (pane.value) ro.observe(pane.value);
 });
 onBeforeUnmount(() => {
@@ -248,7 +259,7 @@ onBeforeUnmount(() => {
 
         <p class="spa-muted pe-tip">Click a section in the preview to edit it. Changes show in the preview right away and go live when you publish.</p>
 
-        <div v-for="(b, i) in page.blocks" :key="b.id || `new-${i}`" :ref="(el) => { cards[i] = el; }" class="spa-card pe-section" :class="{ 'pe-section--open': openIdx === i }">
+        <div v-for="(b, i) in page.blocks" :key="b.id || `new-${i}`" :ref="(el) => setCard(i, el)" class="spa-card pe-section" :class="{ 'pe-section--open': openIdx === i }">
           <div class="pe-section__head">
             <button type="button" class="pe-section__title" @click="select(i)">
               <span class="pe-caret">{{ openIdx === i ? '▾' : '▸' }}</span>
@@ -302,7 +313,7 @@ onBeforeUnmount(() => {
 .pe-status--draft { background: #fff4e5; color: #8a4b00; }
 .pe-dirty { font-size: 13px; color: #b54708; }
 .pe-notice { font-size: 13px; }
-.pe-body { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(380px, 480px) 1fr; }
+.pe-body { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(380px, 480px) 1fr; grid-template-rows: minmax(0, 1fr); }
 .pe-edit { overflow-y: auto; padding: 1rem 1.25rem 4rem; border-right: 1px solid #e2e5eb; }
 .pe-tip { font-size: 13px; margin: 0 0 0.75rem; }
 .pe-disclosure, .pe-section__title { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; text-align: left; }
@@ -317,9 +328,8 @@ onBeforeUnmount(() => {
 .pe-preview { display: flex; flex-direction: column; min-width: 0; background: #e9ebef; }
 .pe-preview__bar { display: flex; align-items: center; gap: 0.75rem; padding: 0.5rem 1rem; font-size: 13px; }
 .pe-preview__pane { flex: 1; min-height: 0; overflow: hidden; position: relative; }
-.pe-preview__pane--mobile { display: flex; justify-content: center; }
-.pe-frame { border: 0; background: #fff; transform-origin: top left; display: block; }
-.pe-preview__pane--mobile .pe-frame { transform-origin: top center; box-shadow: 0 0 0 1px #cdd2db; }
+.pe-frame { position: absolute; top: 0; border: 0; background: #fff; transform-origin: top left; display: block; }
+.pe-preview__pane--mobile .pe-frame { box-shadow: 0 0 0 1px #cdd2db; }
 .pe-tabs { display: inline-flex; border: 1px solid #cdd2db; border-radius: 6px; overflow: hidden; }
 .pe-tabs button { font: inherit; font-size: 13px; border: 0; background: #fff; padding: 0.3rem 0.7rem; cursor: pointer; }
 .pe-tabs button.on { background: #1d2433; color: #fff; }
