@@ -35,6 +35,9 @@ defineProps({ content: { type: Object, required: true }, variant: { type: String
 .rh--short { min-height: clamp(260px, 22vw, 420px); }
 .rh__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .rh--img::before { content: ''; position: absolute; inset: 0; background: #000; opacity: var(--sp-overlay, 0); z-index: 1; }
+/* The site header floats over this block in cream. On a bright photo (sky,
+   daylight water) it disappears, so shade just the strip it sits in. */
+.rh--img::after { content: ''; position: absolute; left: 0; right: 0; top: 0; height: calc(var(--sp-header-height) * 1.6); background: linear-gradient(rgba(20, 28, 20, 0.55), rgba(20, 28, 20, 0)); z-index: 1; pointer-events: none; }
 .rh__inner { position: relative; z-index: 2; }
 .rh--center .rh__inner { text-align: center; }
 .rh--center :deep(.sp-buttons) { justify-content: center; }

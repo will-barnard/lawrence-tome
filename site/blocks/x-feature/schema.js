@@ -12,6 +12,7 @@ export default {
     imageSide: { type: 'select', label: 'Photo side', options: ['right', 'left'] },
     imageShape: { type: 'select', label: 'Photo shape', options: ['plain', 'arch', 'bleed'], hint: 'bleed = runs to the edge of the screen' },
     imageWidth: { type: 'select', label: 'Photo width', options: ['half', 'narrow'] },
+    imageAspect: { type: 'select', label: 'Photo crop', options: ['natural', 'portrait', 'square', 'wide'], hint: 'natural = show the whole photo' },
     divider: { type: 'select', label: 'Bottom edge', options: ['none', 'slant', 'curve'] },
   },
 };

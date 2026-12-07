@@ -1210,7 +1210,8 @@
             "divider": "none",
             "_style": {
               "bg": "#e6dcc8"
-            }
+            },
+            "imageAspect": "natural"
           }
         },
         {
@@ -1235,7 +1236,8 @@
             "divider": "slant",
             "_style": {
               "bg": "#e6dcc8"
-            }
+            },
+            "imageAspect": "natural"
           }
         },
         {
@@ -1257,7 +1259,8 @@
             "imageSide": "right",
             "imageShape": "plain",
             "imageWidth": "narrow",
-            "divider": "none"
+            "divider": "none",
+            "imageAspect": "portrait"
           }
         }
       ]
@@ -2915,7 +2918,8 @@
             "imageSide": "left",
             "imageShape": "plain",
             "imageWidth": "half",
-            "divider": "none"
+            "divider": "none",
+            "imageAspect": "natural"
           }
         }
       ]

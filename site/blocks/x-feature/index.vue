@@ -5,7 +5,7 @@ defineProps({ content: { type: Object, required: true }, variant: { type: String
 <template>
   <div
     class="ft"
-    :class="[`ft--img-${content.imageSide || 'right'}`, `ft--${content.imageShape || 'plain'}`, `ft--${content.imageWidth || 'half'}`, { 'ft--no-img': !content.image }]"
+    :class="[`ft--img-${content.imageSide || 'right'}`, `ft--${content.imageShape || 'plain'}`, `ft--${content.imageWidth || 'half'}`, `ft--asp-${content.imageAspect || 'natural'}`, { 'ft--no-img': !content.image }]"
     :data-divider="content.divider && content.divider !== 'none' ? content.divider : undefined"
   >
     <div class="ft__text">
@@ -51,6 +51,10 @@ defineProps({ content: { type: Object, required: true }, variant: { type: String
 /* The volunteer photo's soft "arched square": wide horizontal radii, short vertical ones. */
 .ft--arch .ft__img { border-radius: 42% 42% 42% 42% / 14% 14% 14% 14%; aspect-ratio: 1; object-fit: cover; }
 .ft--bleed .ft__img { aspect-ratio: 2 / 1; object-fit: cover; }
+/* An explicit crop wins over the shape's default (declared after it). */
+.ft--asp-portrait .ft__img { aspect-ratio: 5 / 8; object-fit: cover; }
+.ft--asp-square .ft__img { aspect-ratio: 1; object-fit: cover; }
+.ft--asp-wide .ft__img { aspect-ratio: 2 / 1; object-fit: cover; }
 
 @media (max-width: 767px) {
   .ft { grid-template-columns: var(--sp-gutter) 1fr var(--sp-gutter); row-gap: 2rem; }
