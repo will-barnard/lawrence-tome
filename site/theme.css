@@ -1,0 +1,158 @@
+/* Lawrence Tome — tokens captured from lawrencetome.com (Squarespace 7.1).
+   Squarespace scales type with the viewport; the clamp()s below reproduce
+   that at 1440–1800px and stop shrinking at phone sizes.
+
+   Palette (Squarespace site colours):
+     cream  #F4F3E8  "white"        page background
+     green  #212E21  "black"        text, dark sections
+     yellow #F0ED78  "accent"       underlines, footer wave, parade button
+     beige  #E6DCC8  "lightAccent"  volunteer / Patreon sections
+     sage   #AEC0AB  "darkAccent"   small headings on light sections
+
+   Anything below the :root block overrides core/client/styles/base.css,
+   which loads after this file, so selectors are prefixed with .sp-site to
+   win on specificity rather than relying on order. */
+:root {
+  --lt-cream: #f4f3e8;
+  --lt-green: #212e21;
+  --lt-yellow: #f0ed78;
+  --lt-beige: #e6dcc8;
+  --lt-sage: #aec0ab;
+
+  --sp-font-body: 'Cormorant Garamond', 'EB Garamond', Garamond, Georgia, serif;
+  --sp-font-heading: 'Cormorant Garamond', 'EB Garamond', Garamond, Georgia, serif;
+  --sp-body-size: clamp(18px, 1.46vw, 26px);
+  --sp-body-line-height: 1.8;
+  --sp-heading-weight: 500;
+  --sp-heading-line-height: 1.3;
+  --sp-heading-letter-spacing: normal;
+  --sp-h1-size: clamp(2.6rem, 6.4vw, 7.2rem);
+  --sp-h2-size: clamp(2.1rem, 3.4vw, 3.9rem);
+  --sp-h3-size: clamp(1.7rem, 2.66vw, 3rem);
+  --sp-color-text: var(--lt-green);
+  --sp-color-bg: var(--lt-cream);
+  --sp-color-link: var(--lt-green);
+  --sp-content-width: 1320px;
+  --sp-gutter: clamp(20px, 4vw, 64px);
+  --sp-gap: clamp(24px, 4vw, 72px);
+  --sp-section-pad: clamp(56px, 6vw, 110px);
+  --sp-radius: 0;
+  --sp-btn-bg: #000;
+  --sp-btn-color: var(--lt-cream);
+  --sp-btn-radius: 50%;
+  --sp-btn-pad: 1.05em 1.7em;
+  --sp-btn-weight: 400;
+  --sp-header-bg: transparent;
+  --sp-header-color: var(--lt-green);
+  --sp-header-height: clamp(110px, 10.8vw, 194px);
+  --sp-header-position: absolute;
+  --sp-footer-bg: var(--lt-cream);
+  --sp-footer-color: var(--lt-green);
+  --sp-nav-size: clamp(15px, 1.2vw, 21px);
+}
+
+body { font-weight: 300; }
+::selection { background: var(--lt-yellow); color: var(--lt-green); }
+
+/* Sections position their own dividers (see "Dividers" below). */
+.sp-site .sp-section { position: relative; }
+
+/* ── Header ───────────────────────────────────────────────────────────────
+   Squarespace layout: nav on the left (wrapping to two rows), the title in
+   the centre, the Instagram icon on the right. The header floats over the
+   first section on every page; over a dark hero its text turns cream. */
+.sp-site .sp-header { left: 0; right: 0; }
+.sp-site .sp-header__inner {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  max-width: 1440px;
+}
+.sp-site .sp-header__brand {
+  grid-column: 2;
+  grid-row: 1;
+  justify-content: center;
+  text-align: center;
+  max-width: 12em;
+  font-size: clamp(1.35rem, 2.42vw, 2.75rem);
+  font-weight: 500;
+  line-height: 1.4;
+}
+.sp-site .sp-header__nav {
+  grid-column: 1;
+  grid-row: 1;
+  gap: 0.15em 0.6em;
+  max-width: 16em;
+  font-size: var(--sp-nav-size);
+}
+.sp-site .sp-header__nav a { font-weight: 300; opacity: 0.85; padding-bottom: 0.15em; text-decoration: none; }
+.sp-site .sp-header__nav a.router-link-exact-active { opacity: 1; text-decoration: none; box-shadow: inset 0 -1px 0 currentColor; }
+.sp-site .sp-header__nav a:hover { opacity: 1; }
+.sp-site:has(main > .sp-block--x-river-hero:first-child) .sp-header { --sp-header-color: var(--lt-cream); }
+
+@media (max-width: 767px) {
+  .sp-site .sp-header__inner { grid-template-columns: 1fr auto; }
+  .sp-site .sp-header__brand { grid-column: 1; justify-content: flex-start; text-align: left; }
+  .sp-site .sp-header__toggle { grid-column: 2; }
+  .sp-site .sp-header__nav { max-width: none; background: var(--lt-cream); color: var(--lt-green); }
+}
+
+/* Every page's first section clears the floating header. */
+.sp-site main > .sp-section:first-child:not(.sp-block--x-river-hero) { padding-top: calc(var(--sp-header-height) + var(--sp-section-pad) * 0.5); }
+
+/* ── Buttons ──────────────────────────────────────────────────────────────
+   Squarespace "pill" here is a true ellipse (border-radius 100%). */
+.sp-site .sp-button { line-height: 1.2; text-align: center; transition: transform 0.15s ease; }
+.sp-site .sp-button:hover { transform: scale(1.04); }
+.sp-site .sp-button--yellow { --sp-btn-bg: var(--lt-yellow); --sp-btn-color: #000; }
+
+/* ── Footer ───────────────────────────────────────────────────────────────
+   "Lawrence Tome / King of the River", centred, over the yellow river wave. */
+.sp-site .sp-footer { text-align: center; padding: clamp(48px, 5vw, 96px) 0 clamp(70px, 7vw, 120px); position: relative; overflow: hidden; }
+.sp-site .sp-footer__inner { justify-items: center; gap: 0.75rem; }
+.sp-site .sp-footer .sp-richtext p { margin: 0 0 0.6em; }
+.sp-site .sp-footer__social a { text-decoration: none; font-size: 0.85em; opacity: 0.8; }
+.sp-site .sp-footer::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: clamp(24px, 3vw, 48px);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'%3E%3Cpath d='M0 30 C25 30 25 6 50 6 S75 30 100 30 125 6 150 6 175 30 200 30' fill='none' stroke='%23f0ed78' stroke-width='5'/%3E%3C/svg%3E") left bottom / clamp(220px, 19vw, 360px) 100% repeat-x;
+}
+
+/* ── Dividers ─────────────────────────────────────────────────────────────
+   Squarespace section dividers: the bottom edge of a section is cut into a
+   shape that reveals the cream page underneath. A block opts in with
+   data-divider on its root; the shape is a mask so its colour stays a token. */
+.sp-site .sp-section:has(> [data-divider='curve'])::after,
+.sp-site .sp-section:has(> [data-divider='slant'])::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: clamp(40px, 7vw, 120px);
+  background: var(--lt-cream);
+  pointer-events: none;
+  z-index: 3;
+  -webkit-mask: var(--lt-divider-mask) center / 100% 100% no-repeat;
+  mask: var(--lt-divider-mask) center / 100% 100% no-repeat;
+}
+.sp-site .sp-section:has(> [data-divider='curve']) {
+  --lt-divider-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0 Q50 130 100 0 V100 H0 Z'/%3E%3C/svg%3E");
+}
+.sp-site .sp-section:has(> [data-divider='slant']) {
+  --lt-divider-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 100 L25 0 L100 100 Z'/%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sp-site .sp-button { transition: none; }
+  .sp-site .sp-button:hover { transform: none; }
+}
+
+/* Full-bleed blocks own their spacing. */
+.sp-site .sp-block--x-river-hero,
+.sp-site .sp-block--x-coord-marquee { padding: 0; }
+.sp-site .sp-block--x-coord-marquee { padding: clamp(8px, 1.5vw, 28px) 0; }

@@ -1,0 +1,3056 @@
+{
+  "version": 1,
+  "site": {
+    "siteTitle": "Lawrence Tome: King of the River",
+    "seoDescription": "Lawrence Tome is the king of the Chicago River",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,300&display=swap",
+    "nav": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Shows",
+        "href": "/shows"
+      },
+      {
+        "label": "Photos",
+        "href": "/photos-lawrence-tome-shows"
+      },
+      {
+        "label": "Videos",
+        "href": "/videos"
+      },
+      {
+        "label": "River Parade",
+        "href": "/river-parade"
+      },
+      {
+        "label": "About",
+        "href": "/about-lawrence-tome"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact-lawrence-tome"
+      }
+    ],
+    "footer": {
+      "text": "<p>Lawrence Tome</p><p>King of the River</p>",
+      "links": []
+    },
+    "social": [
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/lawrence_tome_"
+      }
+    ]
+  },
+  "media": [
+    {
+      "id": "d1d5dd37-dji-0072.jpg",
+      "file": "d1d5dd37-dji-0072.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 1127390
+    },
+    {
+      "id": "a4804723-20653e3dccc2623a6b0391e28251a105.jpg",
+      "file": "a4804723-20653e3dccc2623a6b0391e28251a105.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1080,
+      "mime": "image/webp",
+      "size": 252798
+    },
+    {
+      "id": "17b317b7-photo-2026-01-04-00-22-31.jpeg",
+      "file": "17b317b7-photo-2026-01-04-00-22-31.jpeg",
+      "alt": "",
+      "width": 960,
+      "height": 1280,
+      "mime": "image/webp",
+      "size": 144056
+    },
+    {
+      "id": "a313d903-a07a3f60-baa4-4653-888f-5c234a344c2f.jpg",
+      "file": "a313d903-a07a3f60-baa4-4653-888f-5c234a344c2f.jpg",
+      "alt": "",
+      "width": 2048,
+      "height": 1366,
+      "mime": "image/webp",
+      "size": 386738
+    },
+    {
+      "id": "54c79582-000097870023.jpg",
+      "file": "54c79582-000097870023.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1658,
+      "mime": "image/webp",
+      "size": 520188
+    },
+    {
+      "id": "32cbb143-upsidedown.jpg",
+      "file": "32cbb143-upsidedown.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 2500,
+      "mime": "image/webp",
+      "size": 2006388
+    },
+    {
+      "id": "ce827a75-dji-0081.jpg",
+      "file": "ce827a75-dji-0081.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1665,
+      "mime": "image/webp",
+      "size": 980466
+    },
+    {
+      "id": "330493a5-2025-05-10-rivershow-3468.jpg",
+      "file": "330493a5-2025-05-10-rivershow-3468.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 2500,
+      "mime": "image/webp",
+      "size": 614600
+    },
+    {
+      "id": "6c05fdeb-2025-05-10-rivershow-3538.jpg",
+      "file": "6c05fdeb-2025-05-10-rivershow-3538.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 135298
+    },
+    {
+      "id": "719d3412-2025-05-10-rivershow-3565.jpg",
+      "file": "719d3412-2025-05-10-rivershow-3565.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 467464
+    },
+    {
+      "id": "0988935e-2025-05-10-rivershow-3598.jpg",
+      "file": "0988935e-2025-05-10-rivershow-3598.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 689362
+    },
+    {
+      "id": "c94ec31b-2025-05-10-rivershow-3636.jpg",
+      "file": "c94ec31b-2025-05-10-rivershow-3636.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 993616
+    },
+    {
+      "id": "8fe89a5c-2025-05-10-rivershow-3668.jpg",
+      "file": "8fe89a5c-2025-05-10-rivershow-3668.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 575970
+    },
+    {
+      "id": "42228316-2025-05-10-rivershow-3677.jpg",
+      "file": "42228316-2025-05-10-rivershow-3677.jpg",
+      "alt": "",
+      "width": 2222,
+      "height": 3333,
+      "mime": "image/webp",
+      "size": 867024
+    },
+    {
+      "id": "9ab53106-2025-05-10-rivershow-3690.jpg",
+      "file": "9ab53106-2025-05-10-rivershow-3690.jpg",
+      "alt": "",
+      "width": 2222,
+      "height": 3333,
+      "mime": "image/webp",
+      "size": 324416
+    },
+    {
+      "id": "897b069d-2025-05-10-rivershow-3712.jpg",
+      "file": "897b069d-2025-05-10-rivershow-3712.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 329590
+    },
+    {
+      "id": "971708be-2025-05-10-rivershow-3823.jpg",
+      "file": "971708be-2025-05-10-rivershow-3823.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 819558
+    },
+    {
+      "id": "b418be57-2025-05-10-rivershow-3815.jpg",
+      "file": "b418be57-2025-05-10-rivershow-3815.jpg",
+      "alt": "",
+      "width": 2222,
+      "height": 3333,
+      "mime": "image/webp",
+      "size": 149986
+    },
+    {
+      "id": "a6d172a8-2025-05-10-rivershow-3751.jpg",
+      "file": "a6d172a8-2025-05-10-rivershow-3751.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 786108
+    },
+    {
+      "id": "e602903c-2025-05-10-rivershow-3756.jpg",
+      "file": "e602903c-2025-05-10-rivershow-3756.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 1049934
+    },
+    {
+      "id": "eaff3e66-2025-05-10-rivershow-3791.jpg",
+      "file": "eaff3e66-2025-05-10-rivershow-3791.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 308756
+    },
+    {
+      "id": "50ee4fac-2025-05-10-rivershow-3826.jpg",
+      "file": "50ee4fac-2025-05-10-rivershow-3826.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 725470
+    },
+    {
+      "id": "ff13493b-2025-05-10-rivershow-3831.jpg",
+      "file": "ff13493b-2025-05-10-rivershow-3831.jpg",
+      "alt": "",
+      "width": 2222,
+      "height": 3333,
+      "mime": "image/webp",
+      "size": 1244100
+    },
+    {
+      "id": "b4b9209c-2025-05-10-rivershow-3833.jpg",
+      "file": "b4b9209c-2025-05-10-rivershow-3833.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 420094
+    },
+    {
+      "id": "07b26b5e-2025-05-10-rivershow-3839.jpg",
+      "file": "07b26b5e-2025-05-10-rivershow-3839.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 609812
+    },
+    {
+      "id": "44bd2732-2025-05-10-rivershow-3853.jpg",
+      "file": "44bd2732-2025-05-10-rivershow-3853.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 296540
+    },
+    {
+      "id": "fd26c54d-2025-05-10-rivershow-3887.jpg",
+      "file": "fd26c54d-2025-05-10-rivershow-3887.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 526080
+    },
+    {
+      "id": "4e46725f-2025-05-10-rivershow-3891.jpg",
+      "file": "4e46725f-2025-05-10-rivershow-3891.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 357988
+    },
+    {
+      "id": "9f0234cc-2025-05-10-rivershow-3898.jpg",
+      "file": "9f0234cc-2025-05-10-rivershow-3898.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 104970
+    },
+    {
+      "id": "eca461ad-2025-05-10-rivershow-3901.jpg",
+      "file": "eca461ad-2025-05-10-rivershow-3901.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 129354
+    },
+    {
+      "id": "11ccf5fb-2025-05-10-rivershow-3904.jpg",
+      "file": "11ccf5fb-2025-05-10-rivershow-3904.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 368344
+    },
+    {
+      "id": "dfb40014-2025-05-10-rivershow-3917.jpg",
+      "file": "dfb40014-2025-05-10-rivershow-3917.jpg",
+      "alt": "",
+      "width": 2222,
+      "height": 3333,
+      "mime": "image/webp",
+      "size": 1163622
+    },
+    {
+      "id": "33652626-2025-05-10-rivershow-3918.jpg",
+      "file": "33652626-2025-05-10-rivershow-3918.jpg",
+      "alt": "",
+      "width": 2222,
+      "height": 3333,
+      "mime": "image/webp",
+      "size": 1588784
+    },
+    {
+      "id": "39164780-2025-05-10-rivershow-3920.jpg",
+      "file": "39164780-2025-05-10-rivershow-3920.jpg",
+      "alt": "",
+      "width": 2222,
+      "height": 3333,
+      "mime": "image/webp",
+      "size": 1021630
+    },
+    {
+      "id": "dd559cbe-2025-05-10-rivershow-3923.jpg",
+      "file": "dd559cbe-2025-05-10-rivershow-3923.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 934162
+    },
+    {
+      "id": "826a7149-2025-05-10-rivershow-3948.jpg",
+      "file": "826a7149-2025-05-10-rivershow-3948.jpg",
+      "alt": "",
+      "width": 2222,
+      "height": 3333,
+      "mime": "image/webp",
+      "size": 1433514
+    },
+    {
+      "id": "0db718d7-1-dsc08920.jpg",
+      "file": "0db718d7-1-dsc08920.jpg",
+      "alt": "",
+      "width": 2048,
+      "height": 1371,
+      "mime": "image/webp",
+      "size": 225836
+    },
+    {
+      "id": "73b13594-3-dsc08877.jpg",
+      "file": "73b13594-3-dsc08877.jpg",
+      "alt": "",
+      "width": 2048,
+      "height": 1370,
+      "mime": "image/webp",
+      "size": 185316
+    },
+    {
+      "id": "7c47fd1c-4-dsc08869.jpg",
+      "file": "7c47fd1c-4-dsc08869.jpg",
+      "alt": "",
+      "width": 2048,
+      "height": 1370,
+      "mime": "image/webp",
+      "size": 254448
+    },
+    {
+      "id": "37014f34-6-dsc08857.jpg",
+      "file": "37014f34-6-dsc08857.jpg",
+      "alt": "",
+      "width": 2048,
+      "height": 1371,
+      "mime": "image/webp",
+      "size": 515000
+    },
+    {
+      "id": "ee2a39e6-7-dsc08851.jpg",
+      "file": "ee2a39e6-7-dsc08851.jpg",
+      "alt": "",
+      "width": 2048,
+      "height": 1370,
+      "mime": "image/webp",
+      "size": 395978
+    },
+    {
+      "id": "a8e4140c-10-dsc08803.jpg",
+      "file": "a8e4140c-10-dsc08803.jpg",
+      "alt": "",
+      "width": 2048,
+      "height": 1370,
+      "mime": "image/webp",
+      "size": 371506
+    },
+    {
+      "id": "0b0e60cf-15-dsc08761.jpg",
+      "file": "0b0e60cf-15-dsc08761.jpg",
+      "alt": "",
+      "width": 2048,
+      "height": 1370,
+      "mime": "image/webp",
+      "size": 379472
+    },
+    {
+      "id": "25b30c9c-17-dsc08733.jpg",
+      "file": "25b30c9c-17-dsc08733.jpg",
+      "alt": "",
+      "width": 2048,
+      "height": 1371,
+      "mime": "image/webp",
+      "size": 361532
+    },
+    {
+      "id": "efc341e4-21-dsc08636.jpg",
+      "file": "efc341e4-21-dsc08636.jpg",
+      "alt": "",
+      "width": 2048,
+      "height": 1370,
+      "mime": "image/webp",
+      "size": 416750
+    },
+    {
+      "id": "326a3b02-20-dsc08645.jpg",
+      "file": "326a3b02-20-dsc08645.jpg",
+      "alt": "",
+      "width": 2048,
+      "height": 1371,
+      "mime": "image/webp",
+      "size": 395034
+    },
+    {
+      "id": "1e46cf71-19-dsc08655.jpg",
+      "file": "1e46cf71-19-dsc08655.jpg",
+      "alt": "",
+      "width": 2048,
+      "height": 1371,
+      "mime": "image/webp",
+      "size": 600710
+    },
+    {
+      "id": "55f16063-11-dsc08795.jpg",
+      "file": "55f16063-11-dsc08795.jpg",
+      "alt": "",
+      "width": 2048,
+      "height": 1370,
+      "mime": "image/webp",
+      "size": 420016
+    },
+    {
+      "id": "b2711bfc-5-dsc08860.jpg",
+      "file": "b2711bfc-5-dsc08860.jpg",
+      "alt": "",
+      "width": 1370,
+      "height": 2048,
+      "mime": "image/webp",
+      "size": 502594
+    },
+    {
+      "id": "cafda689-8-dsc08848.jpg",
+      "file": "cafda689-8-dsc08848.jpg",
+      "alt": "",
+      "width": 1370,
+      "height": 2048,
+      "mime": "image/webp",
+      "size": 260882
+    },
+    {
+      "id": "c101508f-16-dsc08758.jpg",
+      "file": "c101508f-16-dsc08758.jpg",
+      "alt": "",
+      "width": 2048,
+      "height": 1370,
+      "mime": "image/webp",
+      "size": 517386
+    },
+    {
+      "id": "2bce266b-18-dsc08690.jpg",
+      "file": "2bce266b-18-dsc08690.jpg",
+      "alt": "",
+      "width": 2048,
+      "height": 1371,
+      "mime": "image/webp",
+      "size": 452704
+    },
+    {
+      "id": "6d183c02-12-dsc08786.jpg",
+      "file": "6d183c02-12-dsc08786.jpg",
+      "alt": "",
+      "width": 2048,
+      "height": 1371,
+      "mime": "image/webp",
+      "size": 676248
+    },
+    {
+      "id": "5abe4f9d-dsc08989.jpg",
+      "file": "5abe4f9d-dsc08989.jpg",
+      "alt": "",
+      "width": 2048,
+      "height": 1370,
+      "mime": "image/webp",
+      "size": 437016
+    },
+    {
+      "id": "572e6139-dji-0085.jpg",
+      "file": "572e6139-dji-0085.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1666,
+      "mime": "image/webp",
+      "size": 1168698
+    },
+    {
+      "id": "29fccdb5-dji-0099.jpg",
+      "file": "29fccdb5-dji-0099.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1665,
+      "mime": "image/webp",
+      "size": 1177416
+    },
+    {
+      "id": "08ea30a0-dji-0102.jpg",
+      "file": "08ea30a0-dji-0102.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1665,
+      "mime": "image/webp",
+      "size": 1253418
+    },
+    {
+      "id": "c3201b9c-dsc00710.jpg",
+      "file": "c3201b9c-dsc00710.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 615298
+    },
+    {
+      "id": "80bee5de-dsc00722.jpg",
+      "file": "80bee5de-dsc00722.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 757116
+    },
+    {
+      "id": "a21df3fb-dsc00787.jpg",
+      "file": "a21df3fb-dsc00787.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 811630
+    },
+    {
+      "id": "18045b04-dsc00805.jpg",
+      "file": "18045b04-dsc00805.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 698474
+    },
+    {
+      "id": "d7b24ff1-dsc00831.jpg",
+      "file": "d7b24ff1-dsc00831.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 593982
+    },
+    {
+      "id": "fe278354-dsc00855.jpg",
+      "file": "fe278354-dsc00855.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 692458
+    },
+    {
+      "id": "b1f69da3-dsc00900.jpg",
+      "file": "b1f69da3-dsc00900.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 461830
+    },
+    {
+      "id": "230cf590-dsc00928.jpg",
+      "file": "230cf590-dsc00928.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 653026
+    },
+    {
+      "id": "9a92980e-dsc00974.jpg",
+      "file": "9a92980e-dsc00974.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 886542
+    },
+    {
+      "id": "802d8580-dsc00977.jpg",
+      "file": "802d8580-dsc00977.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 1038970
+    },
+    {
+      "id": "523f3cc7-dsc01001.jpg",
+      "file": "523f3cc7-dsc01001.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 1191220
+    },
+    {
+      "id": "78ec66a6-dsc01025.jpg",
+      "file": "78ec66a6-dsc01025.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 1115862
+    },
+    {
+      "id": "555aca2e-dji-0078.jpg",
+      "file": "555aca2e-dji-0078.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1665,
+      "mime": "image/webp",
+      "size": 1064020
+    },
+    {
+      "id": "658d5aa3-dji-0081.jpg",
+      "file": "658d5aa3-dji-0081.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1665,
+      "mime": "image/webp",
+      "size": 980466
+    },
+    {
+      "id": "0803220c-dsc06490.jpg",
+      "file": "0803220c-dsc06490.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 234018
+    },
+    {
+      "id": "6218689c-dsc06409.jpg",
+      "file": "6218689c-dsc06409.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 214720
+    },
+    {
+      "id": "8ac0d264-dsc06542.jpg",
+      "file": "8ac0d264-dsc06542.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 144130
+    },
+    {
+      "id": "ffb6ca85-dsc06426.jpg",
+      "file": "ffb6ca85-dsc06426.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 3750,
+      "mime": "image/webp",
+      "size": 468240
+    },
+    {
+      "id": "67f6667f-dsc06581.jpg",
+      "file": "67f6667f-dsc06581.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 179908
+    },
+    {
+      "id": "30b1d70e-dsc06399.jpg",
+      "file": "30b1d70e-dsc06399.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 161972
+    },
+    {
+      "id": "3f68e9d9-dsc06459.jpg",
+      "file": "3f68e9d9-dsc06459.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 179270
+    },
+    {
+      "id": "eb6bc9fd-dsc06571.jpg",
+      "file": "eb6bc9fd-dsc06571.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 138894
+    },
+    {
+      "id": "4704eeac-dsc06430.jpg",
+      "file": "4704eeac-dsc06430.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 238978
+    },
+    {
+      "id": "c03288eb-dsc06527.jpg",
+      "file": "c03288eb-dsc06527.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 255036
+    },
+    {
+      "id": "d88a4820-dsc06434.jpg",
+      "file": "d88a4820-dsc06434.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 244742
+    },
+    {
+      "id": "88f3cc83-dsc06562.jpg",
+      "file": "88f3cc83-dsc06562.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 261110
+    },
+    {
+      "id": "9767cecb-dsc06467.jpg",
+      "file": "9767cecb-dsc06467.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 168946
+    },
+    {
+      "id": "f2af2ef9-dsc06517.jpg",
+      "file": "f2af2ef9-dsc06517.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 112044
+    },
+    {
+      "id": "50346c84-dsc06438.jpg",
+      "file": "50346c84-dsc06438.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 240712
+    },
+    {
+      "id": "c69cf8f2-dsc06557.jpg",
+      "file": "c69cf8f2-dsc06557.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 162420
+    },
+    {
+      "id": "d7c85d9f-dsc06584.jpg",
+      "file": "d7c85d9f-dsc06584.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 169796
+    },
+    {
+      "id": "64716c6d-dsc06605.jpg",
+      "file": "64716c6d-dsc06605.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 519014
+    },
+    {
+      "id": "490628bf-bekin64-bekin64-r1-e003.jpg",
+      "file": "490628bf-bekin64-bekin64-r1-e003.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1767,
+      "mime": "image/webp",
+      "size": 1489914
+    },
+    {
+      "id": "331be4d8-4-alek-shnayder.jpg",
+      "file": "331be4d8-4-alek-shnayder.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 766762
+    },
+    {
+      "id": "add66773-10-alek-shnayder.jpg",
+      "file": "add66773-10-alek-shnayder.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 1219390
+    },
+    {
+      "id": "1a04c1cd-8-alek-shnayder.jpg",
+      "file": "1a04c1cd-8-alek-shnayder.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 1221776
+    },
+    {
+      "id": "dda4ab0d-1-alek-shnayder.jpg",
+      "file": "dda4ab0d-1-alek-shnayder.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 572156
+    },
+    {
+      "id": "85942f0d-5-alek-shnayder.jpg",
+      "file": "85942f0d-5-alek-shnayder.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 607808
+    },
+    {
+      "id": "c5837ba7-2-alek-shnayder.jpg",
+      "file": "c5837ba7-2-alek-shnayder.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 540716
+    },
+    {
+      "id": "b88fbd8d-img-5913-katherine-obbagy.jpeg",
+      "file": "b88fbd8d-img-5913-katherine-obbagy.jpeg",
+      "alt": "",
+      "width": 2500,
+      "height": 3333,
+      "mime": "image/webp",
+      "size": 945112
+    },
+    {
+      "id": "96ec60b5-inbound419778785509151960-chris-bourg.jpg",
+      "file": "96ec60b5-inbound419778785509151960-chris-bourg.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 3336,
+      "mime": "image/webp",
+      "size": 1601898
+    },
+    {
+      "id": "f7dff8bc-inbound1048638485805705990-chris-bourg.jpg",
+      "file": "f7dff8bc-inbound1048638485805705990-chris-bourg.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1667,
+      "mime": "image/webp",
+      "size": 526232
+    },
+    {
+      "id": "692354a4-img-9260-sean-huggins.jpeg",
+      "file": "692354a4-img-9260-sean-huggins.jpeg",
+      "alt": "",
+      "width": 2500,
+      "height": 1515,
+      "mime": "image/webp",
+      "size": 601092
+    },
+    {
+      "id": "dc3a407f-img-5936-katherine-obbagy.jpeg",
+      "file": "dc3a407f-img-5936-katherine-obbagy.jpeg",
+      "alt": "",
+      "width": 2500,
+      "height": 3333,
+      "mime": "image/webp",
+      "size": 493058
+    },
+    {
+      "id": "34d1777d-inbound2169314042131331136-lydia-miller.jpg",
+      "file": "34d1777d-inbound2169314042131331136-lydia-miller.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1406,
+      "mime": "image/webp",
+      "size": 270404
+    },
+    {
+      "id": "9148bcd4-inbound2549175634002854470-adam-jentleson.jpg",
+      "file": "9148bcd4-inbound2549175634002854470-adam-jentleson.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1875,
+      "mime": "image/webp",
+      "size": 513498
+    },
+    {
+      "id": "88ee4108-river-show-01.jpg",
+      "file": "88ee4108-river-show-01.jpg",
+      "alt": "",
+      "width": 2250,
+      "height": 2250,
+      "mime": "image/webp",
+      "size": 717718
+    },
+    {
+      "id": "6ad41bf3-river-show-02.jpg",
+      "file": "6ad41bf3-river-show-02.jpg",
+      "alt": "",
+      "width": 2250,
+      "height": 2250,
+      "mime": "image/webp",
+      "size": 558458
+    },
+    {
+      "id": "a6f79038-river-show-03.jpg",
+      "file": "a6f79038-river-show-03.jpg",
+      "alt": "",
+      "width": 2250,
+      "height": 2250,
+      "mime": "image/webp",
+      "size": 415804
+    },
+    {
+      "id": "b63a5829-river-show-04.jpg",
+      "file": "b63a5829-river-show-04.jpg",
+      "alt": "",
+      "width": 2250,
+      "height": 2250,
+      "mime": "image/webp",
+      "size": 442914
+    },
+    {
+      "id": "ddc41f71-lawrence-tome-character.jpeg",
+      "file": "ddc41f71-lawrence-tome-character.jpeg",
+      "alt": "",
+      "width": 2500,
+      "height": 3438,
+      "mime": "image/webp",
+      "size": 315696
+    },
+    {
+      "id": "ffd9d48c-bbc034f7-39ab-4132-9156-6f0dfe9edf0a.jpeg",
+      "file": "ffd9d48c-bbc034f7-39ab-4132-9156-6f0dfe9edf0a.jpeg",
+      "alt": "",
+      "width": 2233,
+      "height": 1496,
+      "mime": "image/webp",
+      "size": 569086
+    },
+    {
+      "id": "60482721-img-0081.jpeg",
+      "file": "60482721-img-0081.jpeg",
+      "alt": "",
+      "width": 2044,
+      "height": 1362,
+      "mime": "image/webp",
+      "size": 626962
+    },
+    {
+      "id": "d86698e4-img-0080.jpeg",
+      "file": "d86698e4-img-0080.jpeg",
+      "alt": "",
+      "width": 2500,
+      "height": 1932,
+      "mime": "image/webp",
+      "size": 231360
+    },
+    {
+      "id": "e16e4873-9a405b674c32e81e3c7f952f4a808ed2.jpg",
+      "file": "e16e4873-9a405b674c32e81e3c7f952f4a808ed2.jpg",
+      "alt": "",
+      "width": 1776,
+      "height": 1184,
+      "mime": "image/webp",
+      "size": 573984
+    },
+    {
+      "id": "3bfc2a59-07-siren-island-process.jpg",
+      "file": "3bfc2a59-07-siren-island-process.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1932,
+      "mime": "image/webp",
+      "size": 561750
+    },
+    {
+      "id": "9d4fa3a3-000087640005.jpg",
+      "file": "9d4fa3a3-000087640005.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1831,
+      "mime": "image/webp",
+      "size": 382366
+    },
+    {
+      "id": "33ff0b81-176140837-10157603021301059-1528909357714825335-n.jpg",
+      "file": "33ff0b81-176140837-10157603021301059-1528909357714825335-n.jpg",
+      "alt": "",
+      "width": 1544,
+      "height": 1024,
+      "mime": "image/webp",
+      "size": 320378
+    },
+    {
+      "id": "s-benjamin-kinsinger-siren-island-statement-of-commitment.pdf",
+      "file": "s-benjamin-kinsinger-siren-island-statement-of-commitment.pdf",
+      "alt": "",
+      "mime": "application/pdf",
+      "size": 612658
+    },
+    {
+      "id": "s-benjamin-kinsinger-urban-rivers-statement-of-commitment.pdf",
+      "file": "s-benjamin-kinsinger-urban-rivers-statement-of-commitment.pdf",
+      "alt": "",
+      "mime": "application/pdf",
+      "size": 135598
+    }
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "title": "Home",
+      "status": "published",
+      "seo": {
+        "title": "Home - Lawrence Tome",
+        "description": "Lawrence Tome is the king of the Chicago River"
+      },
+      "blocks": [
+        {
+          "type": "x-river-hero",
+          "props": {
+            "image": {
+              "src": "/media/d1d5dd37-dji-0072.jpg",
+              "alt": "",
+              "width": 2500,
+              "height": 1667
+            },
+            "heading": "",
+            "headingStyle": "plain",
+            "align": "center",
+            "buttons": [],
+            "buttonColor": "black",
+            "height": "tall",
+            "divider": "none",
+            "_style": {
+              "bg": "#212e21"
+            }
+          }
+        },
+        {
+          "type": "x-coord-marquee",
+          "props": {
+            "text": "41.939407, -87.692014",
+            "speed": "normal"
+          }
+        },
+        {
+          "type": "x-shows",
+          "props": {
+            "upcomingHeading": "Next Shows:",
+            "pastHeading": "",
+            "emptyText": "",
+            "image": {
+              "src": "/media/a4804723-20653e3dccc2623a6b0391e28251a105.jpg",
+              "alt": "",
+              "width": 1620,
+              "height": 1080
+            },
+            "imageSide": "right",
+            "shows": [
+              {
+                "date": "11/20/26",
+                "title": "Secret (Off-River) Show",
+                "url": "https://www.secretparty.io/events/pinball-sisyphus"
+              }
+            ]
+          },
+          "variant": "next"
+        },
+        {
+          "type": "x-video",
+          "props": {
+            "heading": "Swamp Thing Music Video",
+            "headingLevel": "h2",
+            "body": "",
+            "size": "medium",
+            "videos": [
+              {
+                "src": "https://www.youtube.com/watch?v=7FodkhpVRSM",
+                "title": "Lawrence Tome - Swamp Thing (Official Music Video)",
+                "credit": "",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "x-newsletter",
+          "props": {
+            "heading": "When is the next Secret River Show?",
+            "intro": "<p>Sign up with your email address to receive news and updates about shows</p><p>(Emails will appear under ‘Promotions’)</p>",
+            "askName": true,
+            "firstNameLabel": "First Name",
+            "lastNameLabel": "Last Name",
+            "emailLabel": "Email Address",
+            "buttonLabel": "Sign Up",
+            "successMessage": "Thank you!",
+            "footnote": "41.939407, -87.692014"
+          }
+        },
+        {
+          "type": "x-feature",
+          "props": {
+            "heading": "We need You!",
+            "subheading": "To Join the River Crew!",
+            "body": "<p>Want to be a part of the fun of Secret River Shows? We are looking for volunteers to grow the Secret River Shows!</p>",
+            "button": {
+              "label": "Volunteer Form",
+              "href": "https://forms.gle/YNkfWSs7q4mHXTjRA"
+            },
+            "image": {
+              "src": "/media/17b317b7-photo-2026-01-04-00-22-31.jpeg",
+              "alt": "",
+              "width": 960,
+              "height": 1280
+            },
+            "imageSide": "right",
+            "imageShape": "arch",
+            "imageWidth": "half",
+            "divider": "none",
+            "_style": {
+              "bg": "#e6dcc8"
+            }
+          }
+        },
+        {
+          "type": "x-feature",
+          "props": {
+            "heading": "Support the \nKing of the River on Patreon",
+            "subheading": "",
+            "body": "",
+            "button": {
+              "label": "Patreon",
+              "href": "https://patreon.com/KingoftheRiver"
+            },
+            "image": {
+              "src": "/media/a313d903-a07a3f60-baa4-4653-888f-5c234a344c2f.jpg",
+              "alt": "",
+              "width": 2048,
+              "height": 1366
+            },
+            "imageSide": "right",
+            "imageShape": "bleed",
+            "imageWidth": "half",
+            "divider": "slant",
+            "_style": {
+              "bg": "#e6dcc8"
+            }
+          }
+        },
+        {
+          "type": "x-feature",
+          "props": {
+            "heading": "",
+            "subheading": "",
+            "body": "<p>There are no laws on the river.</p><p>A pilgrim once sailed from Tierra Del Fuego up through the America's until he reached the throne of the River King.<br>He asked: \"Is there music in the water?\"<br>The King replied: \"Yes. And sometimes human shit.\"<br>That was 317 years ago.<br>We celebrate that moment on no particular day, because it happened on no particular day.</p>",
+            "button": {
+              "label": "",
+              "href": ""
+            },
+            "image": {
+              "src": "/media/54c79582-000097870023.jpg",
+              "alt": "",
+              "width": 2500,
+              "height": 1658
+            },
+            "imageSide": "right",
+            "imageShape": "plain",
+            "imageWidth": "narrow",
+            "divider": "none"
+          }
+        }
+      ]
+    },
+    {
+      "path": "/shows",
+      "title": "Shows",
+      "status": "published",
+      "seo": {
+        "title": "Lawrence Tome: King of the River",
+        "description": "Upcoming and past shows from singer/songwriter Lawrence Tome in Chicago, IL"
+      },
+      "blocks": [
+        {
+          "type": "x-shows",
+          "props": {
+            "upcomingHeading": "Upcoming Shows",
+            "pastHeading": "Past Shows",
+            "emptyText": "",
+            "image": {
+              "src": "/media/32cbb143-upsidedown.jpg",
+              "alt": "",
+              "width": 2500,
+              "height": 2500
+            },
+            "imageSide": "right",
+            "shows": [
+              {
+                "date": "11/20/26",
+                "title": "Secret (Off-River) Show",
+                "url": "https://www.secretparty.io/events/pinball-sisyphus"
+              },
+              {
+                "date": "9/15/26",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "8/27/26",
+                "title": "Lemon",
+                "url": ""
+              },
+              {
+                "date": "6/20/26",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "6/13/26",
+                "title": "Old Town Art Fest 2pm",
+                "url": ""
+              },
+              {
+                "date": "5/28/26",
+                "title": "Cubby Bear",
+                "url": ""
+              },
+              {
+                "date": "5/25/26",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "1/18/26",
+                "title": "SPACE Evanston",
+                "url": ""
+              },
+              {
+                "date": "11/1/25",
+                "title": "Secret River Show (Downtown)",
+                "url": ""
+              },
+              {
+                "date": "9/28/25",
+                "title": "Secret River Show (alt location)",
+                "url": ""
+              },
+              {
+                "date": "9/20/25",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "8/17/25",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "8/16/25",
+                "title": "Sound Waves",
+                "url": ""
+              },
+              {
+                "date": "8/10/25",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "8/8/25",
+                "title": "Underground Lounge",
+                "url": ""
+              },
+              {
+                "date": "8/6/25",
+                "title": "Spell of Wonder (Horner Park)",
+                "url": ""
+              },
+              {
+                "date": "8/3/25",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "7/19/25",
+                "title": "River Parade",
+                "url": ""
+              },
+              {
+                "date": "6/29/15",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "7/5/25",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "6/15/25",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "6/7/25",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "6/6/25",
+                "title": "Larry’s Bar Patio",
+                "url": ""
+              },
+              {
+                "date": "6/5/25",
+                "title": "Broken Shaker",
+                "url": ""
+              },
+              {
+                "date": "5/26/25",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "5/18/25",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "5/10/25",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "5/3/25",
+                "title": "Bricktown",
+                "url": ""
+              },
+              {
+                "date": "3/15/25",
+                "title": "Outpost After Dark",
+                "url": ""
+              },
+              {
+                "date": "3/5/25",
+                "title": "Liar’s Club",
+                "url": ""
+              },
+              {
+                "date": "1/29/25",
+                "title": "Phyllis’ Musical Inn",
+                "url": ""
+              },
+              {
+                "date": "12/7/24",
+                "title": "Curious Bar - La Rochelle, France",
+                "url": ""
+              },
+              {
+                "date": "12/6/24",
+                "title": "Le Bathyscaphe - La Rochelle, France",
+                "url": ""
+              },
+              {
+                "date": "11/30/24",
+                "title": "Antichambre - La Rochelle, France",
+                "url": ""
+              },
+              {
+                "date": "11/2/24",
+                "title": "Grandview - Guangzhou, China",
+                "url": ""
+              },
+              {
+                "date": "11/1/24",
+                "title": "Grandview - Guangzhou, China",
+                "url": ""
+              },
+              {
+                "date": "10/13/24",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "10/13/24",
+                "title": "Cole’s Bar",
+                "url": ""
+              },
+              {
+                "date": "9/22/24",
+                "title": "Piano Forte",
+                "url": ""
+              },
+              {
+                "date": "9/29/24",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "10/5/24",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "8/19/24",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "8/18/24",
+                "title": "The Burlington",
+                "url": ""
+              },
+              {
+                "date": "8/11/24",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "8/4/24",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "7/17/24",
+                "title": "The Apartment x Space.01",
+                "url": ""
+              },
+              {
+                "date": "7/14/24",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "7/7/24",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "6/5/24",
+                "title": "Lemon",
+                "url": ""
+              },
+              {
+                "date": "5/22/24",
+                "title": "The Hideout",
+                "url": ""
+              },
+              {
+                "date": "5/25/24",
+                "title": "Judson and Moore",
+                "url": ""
+              },
+              {
+                "date": "5/27/24",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "5/1/24",
+                "title": "Lemon",
+                "url": ""
+              },
+              {
+                "date": "4/28/24",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "4/6/24",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "4/3/24",
+                "title": "Lemon",
+                "url": ""
+              },
+              {
+                "date": "3/5/24",
+                "title": "Sleeping Village",
+                "url": ""
+              },
+              {
+                "date": "2/15/24",
+                "title": "Carol’s Pub",
+                "url": ""
+              },
+              {
+                "date": "2/10/24",
+                "title": "Color Club",
+                "url": ""
+              },
+              {
+                "date": "1/27/24",
+                "title": "Unsigned Open Mic",
+                "url": ""
+              },
+              {
+                "date": "12/31/23",
+                "title": "New Year’s Eve - Chop Shop",
+                "url": ""
+              },
+              {
+                "date": "11/11/23",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "11/9/23",
+                "title": "Montrose Saloon",
+                "url": ""
+              },
+              {
+                "date": "10/10/23",
+                "title": "Carol’s Pub",
+                "url": ""
+              },
+              {
+                "date": "9/24/23",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "9/17/23",
+                "title": "Ravenswood ArtWalk",
+                "url": ""
+              },
+              {
+                "date": "9/9/23",
+                "title": "Sheet’s Creek (Spring Bay, IL)",
+                "url": ""
+              },
+              {
+                "date": "8/27/23",
+                "title": "Cole’s Bar",
+                "url": ""
+              },
+              {
+                "date": "8/23/23",
+                "title": "Gallery Cabaret",
+                "url": ""
+              },
+              {
+                "date": "8/13/23",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "7/22/23",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "6/12/23",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "6/8/23",
+                "title": "Golden Dagger",
+                "url": ""
+              },
+              {
+                "date": "4/12/23",
+                "title": "The Owl",
+                "url": ""
+              },
+              {
+                "date": "4/3/23",
+                "title": "Reggie’s",
+                "url": ""
+              },
+              {
+                "date": "3/31/23",
+                "title": "Gallery Cabaret",
+                "url": ""
+              },
+              {
+                "date": "3/20/23",
+                "title": "Montrose Saloon",
+                "url": ""
+              },
+              {
+                "date": "3/11/23",
+                "title": "Color Club",
+                "url": ""
+              },
+              {
+                "date": "1/23/23",
+                "title": "California Clipper",
+                "url": ""
+              },
+              {
+                "date": "12/16/22",
+                "title": "Golden Dagger",
+                "url": ""
+              },
+              {
+                "date": "10/23/22",
+                "title": "The Last River Show",
+                "url": ""
+              },
+              {
+                "date": "10/9/22",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "9/17/22",
+                "title": "Secret River Show",
+                "url": ""
+              },
+              {
+                "date": "8/19/22",
+                "title": "Chop Shop",
+                "url": ""
+              },
+              {
+                "date": "2/6/22",
+                "title": "Uncommon Ground",
+                "url": ""
+              }
+            ]
+          },
+          "variant": "full"
+        },
+        {
+          "type": "x-video",
+          "props": {
+            "heading": "King of the River",
+            "headingLevel": "h1",
+            "body": "From the 2022 summer season; returning to the river this spring",
+            "size": "wide",
+            "videos": [
+              {
+                "src": "https://www.youtube.com/watch?v=dGi-6VaAjEM",
+                "title": "",
+                "credit": "",
+                "note": ""
+              },
+              {
+                "src": "https://www.youtube.com/watch?v=6iLRrgX4lYA",
+                "title": "",
+                "credit": "",
+                "note": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "/photos-lawrence-tome-shows",
+      "title": "Photos",
+      "status": "published",
+      "seo": {
+        "title": "Lawrence Tome: King of the River",
+        "description": "Photo gallery of performances by Lawrence Tome, including recent shows on the Chicago River."
+      },
+      "blocks": [
+        {
+          "type": "x-river-hero",
+          "props": {
+            "image": {
+              "src": "/media/ce827a75-dji-0081.jpg",
+              "alt": "",
+              "width": 2500,
+              "height": 1665
+            },
+            "heading": "Secret River Shows",
+            "headingStyle": "underline",
+            "align": "center",
+            "buttons": [],
+            "buttonColor": "black",
+            "height": "medium",
+            "divider": "curve",
+            "_style": {
+              "bg": "#212e21"
+            }
+          }
+        },
+        {
+          "type": "x-photo-set",
+          "props": {
+            "title": "Secret River Show",
+            "date": "5/10/25",
+            "credit": "<p>Photos by Dank (<a href=\"https://www.instagram.com/dankfoto\">@dankfoto</a>)</p>",
+            "captionPosition": "above",
+            "columns": 3,
+            "images": [
+              {
+                "image": {
+                  "src": "/media/330493a5-2025-05-10-rivershow-3468.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 2500
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/6c05fdeb-2025-05-10-rivershow-3538.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/719d3412-2025-05-10-rivershow-3565.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/0988935e-2025-05-10-rivershow-3598.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/c94ec31b-2025-05-10-rivershow-3636.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/8fe89a5c-2025-05-10-rivershow-3668.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/42228316-2025-05-10-rivershow-3677.jpg",
+                  "alt": "",
+                  "width": 2222,
+                  "height": 3333
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/9ab53106-2025-05-10-rivershow-3690.jpg",
+                  "alt": "",
+                  "width": 2222,
+                  "height": 3333
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/897b069d-2025-05-10-rivershow-3712.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/971708be-2025-05-10-rivershow-3823.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/b418be57-2025-05-10-rivershow-3815.jpg",
+                  "alt": "",
+                  "width": 2222,
+                  "height": 3333
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/a6d172a8-2025-05-10-rivershow-3751.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/e602903c-2025-05-10-rivershow-3756.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/eaff3e66-2025-05-10-rivershow-3791.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/50ee4fac-2025-05-10-rivershow-3826.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/ff13493b-2025-05-10-rivershow-3831.jpg",
+                  "alt": "",
+                  "width": 2222,
+                  "height": 3333
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/b4b9209c-2025-05-10-rivershow-3833.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/07b26b5e-2025-05-10-rivershow-3839.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/44bd2732-2025-05-10-rivershow-3853.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/fd26c54d-2025-05-10-rivershow-3887.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/4e46725f-2025-05-10-rivershow-3891.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/9f0234cc-2025-05-10-rivershow-3898.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/eca461ad-2025-05-10-rivershow-3901.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/11ccf5fb-2025-05-10-rivershow-3904.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/dfb40014-2025-05-10-rivershow-3917.jpg",
+                  "alt": "",
+                  "width": 2222,
+                  "height": 3333
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/33652626-2025-05-10-rivershow-3918.jpg",
+                  "alt": "",
+                  "width": 2222,
+                  "height": 3333
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/39164780-2025-05-10-rivershow-3920.jpg",
+                  "alt": "",
+                  "width": 2222,
+                  "height": 3333
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/dd559cbe-2025-05-10-rivershow-3923.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/826a7149-2025-05-10-rivershow-3948.jpg",
+                  "alt": "",
+                  "width": 2222,
+                  "height": 3333
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "x-photo-set",
+          "props": {
+            "title": "Secret River Show",
+            "date": "6/29/25",
+            "credit": "<p>Photos by Lex Johnson (<a href=\"https://www.instagram.com/_lexjohnson99_/\">@_lexjohnson99_</a>)</p>",
+            "captionPosition": "above",
+            "columns": 3,
+            "images": [
+              {
+                "image": {
+                  "src": "/media/0db718d7-1-dsc08920.jpg",
+                  "alt": "",
+                  "width": 2048,
+                  "height": 1371
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/73b13594-3-dsc08877.jpg",
+                  "alt": "",
+                  "width": 2048,
+                  "height": 1370
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/7c47fd1c-4-dsc08869.jpg",
+                  "alt": "",
+                  "width": 2048,
+                  "height": 1370
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/37014f34-6-dsc08857.jpg",
+                  "alt": "",
+                  "width": 2048,
+                  "height": 1371
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/ee2a39e6-7-dsc08851.jpg",
+                  "alt": "",
+                  "width": 2048,
+                  "height": 1370
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/a8e4140c-10-dsc08803.jpg",
+                  "alt": "",
+                  "width": 2048,
+                  "height": 1370
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/0b0e60cf-15-dsc08761.jpg",
+                  "alt": "",
+                  "width": 2048,
+                  "height": 1370
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/25b30c9c-17-dsc08733.jpg",
+                  "alt": "",
+                  "width": 2048,
+                  "height": 1371
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/efc341e4-21-dsc08636.jpg",
+                  "alt": "",
+                  "width": 2048,
+                  "height": 1370
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/326a3b02-20-dsc08645.jpg",
+                  "alt": "",
+                  "width": 2048,
+                  "height": 1371
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/1e46cf71-19-dsc08655.jpg",
+                  "alt": "",
+                  "width": 2048,
+                  "height": 1371
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/55f16063-11-dsc08795.jpg",
+                  "alt": "",
+                  "width": 2048,
+                  "height": 1370
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/b2711bfc-5-dsc08860.jpg",
+                  "alt": "",
+                  "width": 1370,
+                  "height": 2048
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/cafda689-8-dsc08848.jpg",
+                  "alt": "",
+                  "width": 1370,
+                  "height": 2048
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/c101508f-16-dsc08758.jpg",
+                  "alt": "",
+                  "width": 2048,
+                  "height": 1370
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/2bce266b-18-dsc08690.jpg",
+                  "alt": "",
+                  "width": 2048,
+                  "height": 1371
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/6d183c02-12-dsc08786.jpg",
+                  "alt": "",
+                  "width": 2048,
+                  "height": 1371
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/5abe4f9d-dsc08989.jpg",
+                  "alt": "",
+                  "width": 2048,
+                  "height": 1370
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "x-photo-set",
+          "props": {
+            "title": "Secret River Show",
+            "date": "7/7/14",
+            "credit": "<p>Photos by Trevor Jay Prickett (@TrevorJayPrickett)</p>",
+            "captionPosition": "above",
+            "columns": 3,
+            "images": [
+              {
+                "image": {
+                  "src": "/media/572e6139-dji-0085.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1666
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/d1d5dd37-dji-0072.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/29fccdb5-dji-0099.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1665
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/08ea30a0-dji-0102.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1665
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/c3201b9c-dsc00710.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/80bee5de-dsc00722.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/a21df3fb-dsc00787.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/18045b04-dsc00805.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/d7b24ff1-dsc00831.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/fe278354-dsc00855.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/b1f69da3-dsc00900.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/230cf590-dsc00928.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/9a92980e-dsc00974.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/802d8580-dsc00977.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/523f3cc7-dsc01001.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/78ec66a6-dsc01025.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/555aca2e-dji-0078.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1665
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/658d5aa3-dji-0081.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1665
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "x-photo-set",
+          "props": {
+            "title": "Uncommon Ground",
+            "date": "2/6/22",
+            "credit": "<p>Photos by Nick Langlois (<a href=\"https://www.instagram.com/thenicklanglois/\">@thenicklanglois</a>)</p>",
+            "captionPosition": "above",
+            "columns": 3,
+            "images": [
+              {
+                "image": {
+                  "src": "/media/0803220c-dsc06490.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/6218689c-dsc06409.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/8ac0d264-dsc06542.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/ffb6ca85-dsc06426.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 3750
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/67f6667f-dsc06581.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/30b1d70e-dsc06399.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/3f68e9d9-dsc06459.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/eb6bc9fd-dsc06571.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/4704eeac-dsc06430.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/c03288eb-dsc06527.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/d88a4820-dsc06434.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/88f3cc83-dsc06562.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/9767cecb-dsc06467.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/f2af2ef9-dsc06517.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/50346c84-dsc06438.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/c69cf8f2-dsc06557.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/d7c85d9f-dsc06584.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/64716c6d-dsc06605.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "/videos",
+      "title": "Videos",
+      "status": "published",
+      "seo": {
+        "title": "Lawrence Tome: King of the River"
+      },
+      "blocks": [
+        {
+          "type": "x-video",
+          "props": {
+            "heading": "King of the River",
+            "headingLevel": "h1",
+            "body": "And thereupon there arose a hand and arm clothed in white samite, that held a fair sword in the hand. And therewith the king came out of the water, and his knights, and when he was in his selle the king and the queen made great joy of him. And therewith the king said, where is that knight that hath undertaken the adventure? He is here, said Merlin, and so all the people said.",
+            "size": "wide",
+            "videos": [
+              {
+                "src": "",
+                "title": "",
+                "credit": "Shot by Tommy Trailmix",
+                "note": "Hosted by Squarespace on the old site and can't be copied over. Upload the .mp4 under Media (or put it on YouTube) and paste the link here."
+              }
+            ]
+          }
+        },
+        {
+          "type": "x-video",
+          "props": {
+            "heading": "",
+            "headingLevel": "h2",
+            "body": "",
+            "size": "full",
+            "videos": [
+              {
+                "src": "https://www.youtube.com/watch?v=7FodkhpVRSM",
+                "title": "Lawrence Tome - Swamp Thing (Official Music Video)",
+                "credit": "",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "x-video",
+          "props": {
+            "heading": "",
+            "headingLevel": "h2",
+            "body": "",
+            "size": "wide",
+            "videos": [
+              {
+                "src": "https://www.youtube.com/watch?v=J3Es9Q1GR50",
+                "title": "",
+                "credit": "Shot and Edited by Celestine Urban",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "x-video",
+          "props": {
+            "heading": "",
+            "headingLevel": "h2",
+            "body": "",
+            "size": "wide",
+            "videos": [
+              {
+                "src": "https://www.youtube.com/watch?v=MghLHkZ5Uc8",
+                "title": "",
+                "credit": "",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "x-collage",
+          "props": {
+            "images": [
+              {
+                "image": {
+                  "src": "/media/490628bf-bekin64-bekin64-r1-e003.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1767
+                },
+                "caption": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "x-video",
+          "props": {
+            "heading": "Lawrence Tome at Chop Shop NYE",
+            "headingLevel": "h3",
+            "body": "",
+            "size": "wide",
+            "videos": [
+              {
+                "src": "https://www.youtube.com/watch?v=px2qMU7nt8M",
+                "title": "",
+                "credit": "Shot and edited by Celeste Urban",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "x-video",
+          "props": {
+            "heading": "Lawrence Tome at Carol’s Pub",
+            "headingLevel": "h3",
+            "body": "",
+            "size": "wide",
+            "videos": [
+              {
+                "src": "https://www.youtube.com/watch?v=ZZAzFUpSNj0",
+                "title": "",
+                "credit": "Shot and edited by Celeste Urban",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "x-video",
+          "props": {
+            "heading": "Lawrence Tome at Cole’s Bar",
+            "headingLevel": "h3",
+            "body": "",
+            "size": "wide",
+            "videos": [
+              {
+                "src": "",
+                "title": "",
+                "credit": "Shot by Trejon D’Angelo",
+                "note": "Hosted by Squarespace on the old site and can't be copied over. Upload the .mp4 under Media (or put it on YouTube) and paste the link here."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "/river-parade",
+      "title": "River Parade",
+      "status": "published",
+      "seo": {
+        "title": "Lawrence Tome: King of the River"
+      },
+      "blocks": [
+        {
+          "type": "x-river-hero",
+          "props": {
+            "image": {
+              "src": "/media/331be4d8-4-alek-shnayder.jpg",
+              "alt": "",
+              "width": 2500,
+              "height": 1667
+            },
+            "heading": "The Great River Parade",
+            "headingStyle": "boxed",
+            "align": "left",
+            "buttons": [
+              {
+                "link": {
+                  "label": "Additional Materials for DCASE",
+                  "href": "/dcase-materials"
+                }
+              }
+            ],
+            "buttonColor": "yellow",
+            "height": "medium",
+            "divider": "curve",
+            "_style": {
+              "bg": "#212e21"
+            }
+          }
+        },
+        {
+          "type": "x-collage",
+          "props": {
+            "images": [
+              {
+                "image": {
+                  "src": "/media/add66773-10-alek-shnayder.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                },
+                "caption": ""
+              },
+              {
+                "image": {
+                  "src": "/media/1a04c1cd-8-alek-shnayder.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                },
+                "caption": ""
+              },
+              {
+                "image": {
+                  "src": "/media/dda4ab0d-1-alek-shnayder.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                },
+                "caption": ""
+              }
+            ],
+            "_style": {
+              "bgImage": {
+                "src": "/media/85942f0d-5-alek-shnayder.jpg",
+                "alt": "",
+                "width": 2500,
+                "height": 1667
+              }
+            }
+          }
+        },
+        {
+          "type": "x-collage",
+          "props": {
+            "images": [
+              {
+                "image": {
+                  "src": "/media/c5837ba7-2-alek-shnayder.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                },
+                "caption": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "x-photo-set",
+          "props": {
+            "title": "",
+            "date": "",
+            "credit": "<p>Photos by Katherine Obbagy, Chris Bourg, Sean Huggins, Lydia Miller, Adam Jentleson</p>",
+            "captionPosition": "below",
+            "columns": 4,
+            "images": [
+              {
+                "image": {
+                  "src": "/media/b88fbd8d-img-5913-katherine-obbagy.jpeg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 3333
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/96ec60b5-inbound419778785509151960-chris-bourg.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 3336
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/f7dff8bc-inbound1048638485805705990-chris-bourg.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1667
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/692354a4-img-9260-sean-huggins.jpeg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1515
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/dc3a407f-img-5936-katherine-obbagy.jpeg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 3333
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/34d1777d-inbound2169314042131331136-lydia-miller.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1406
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/9148bcd4-inbound2549175634002854470-adam-jentleson.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1875
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "x-video",
+          "props": {
+            "heading": "The Great River Parade",
+            "headingLevel": "h2",
+            "body": "",
+            "size": "wide",
+            "videos": [
+              {
+                "src": "https://www.youtube.com/watch?v=sqSLNC8W6LY",
+                "title": "",
+                "credit": "",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "card-grid",
+          "props": {
+            "heading": "",
+            "intro": "",
+            "columns": 4,
+            "cards": [
+              {
+                "image": {
+                  "src": "/media/88ee4108-river-show-01.jpg",
+                  "alt": "",
+                  "width": 2250,
+                  "height": 2250
+                },
+                "title": "",
+                "body": "",
+                "link": {
+                  "label": "",
+                  "href": ""
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/6ad41bf3-river-show-02.jpg",
+                  "alt": "",
+                  "width": 2250,
+                  "height": 2250
+                },
+                "title": "",
+                "body": "",
+                "link": {
+                  "label": "La",
+                  "href": "https://maps.app.goo.gl/mgXtY9VSJqXDZZSRA"
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/a6f79038-river-show-03.jpg",
+                  "alt": "",
+                  "width": 2250,
+                  "height": 2250
+                },
+                "title": "",
+                "body": "",
+                "link": {
+                  "label": "Di",
+                  "href": "https://maps.app.goo.gl/J2GkUG4gxnruasvP9"
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/b63a5829-river-show-04.jpg",
+                  "alt": "",
+                  "width": 2250,
+                  "height": 2250
+                },
+                "title": "",
+                "body": "",
+                "link": {
+                  "label": "Da",
+                  "href": "https://maps.app.goo.gl/9mpbSKWPQC2bghRh6"
+                }
+              }
+            ]
+          },
+          "variant": "default"
+        }
+      ]
+    },
+    {
+      "path": "/about-lawrence-tome",
+      "title": "About",
+      "status": "published",
+      "seo": {
+        "title": "Lawrence Tome: King of the River",
+        "description": "Lawrence Tome was born and raised in a Norman Rockwell painting."
+      },
+      "blocks": [
+        {
+          "type": "rich-text",
+          "props": {
+            "body": "<h3>About</h3>",
+            "_style": {
+              "bg": "#ffffff",
+              "color": "#aec0ab",
+              "align": "center"
+            }
+          }
+        },
+        {
+          "type": "x-feature",
+          "props": {
+            "heading": "",
+            "subheading": "",
+            "body": "<p>Lawrence Tome never</p><p>Falls. His hands have never felt</p><p>Earth except to touch</p><p><br></p><p>When startled, Lawrence Tome dissolves into a puddle of tears.</p><p>Lawrence Tome rests at the bottom of hollowtop lake in the tobacco root mountains outside of Pony Montana. Many fishermen have felt the water stir as somber melodies float up from the depths breaking the surface, reaching toward the stars.</p><p>A man known by most as Flint Michigan claimed to have Lawrence Tome on his line for 17 hours, 46 minutes, and 22 seconds. Repeatedly pulled into the water, Flint nearly drowned keeping hold of his rod. When he finally pulled in the line, there was a treasure map at the end of his hook.</p><p>Lawrence Tome was born and raised in a Norman Rockwell painting.</p><p>Lawrence Tome is the King of the River.</p>",
+            "button": {
+              "label": "",
+              "href": ""
+            },
+            "image": {
+              "src": "/media/ddc41f71-lawrence-tome-character.jpeg",
+              "alt": "",
+              "width": 2500,
+              "height": 3438
+            },
+            "imageSide": "left",
+            "imageShape": "plain",
+            "imageWidth": "half",
+            "divider": "none"
+          }
+        }
+      ]
+    },
+    {
+      "path": "/contact-lawrence-tome",
+      "title": "Contact",
+      "status": "published",
+      "seo": {
+        "title": "Lawrence Tome: King of the River",
+        "description": "Leave a quick message for Lawrence Tome."
+      },
+      "blocks": [
+        {
+          "type": "contact-form",
+          "props": {
+            "heading": "Carrier pigeons aren’t always reliable",
+            "intro": "",
+            "fields": [
+              {
+                "label": "First Name",
+                "name": "first_name",
+                "type": "text",
+                "required": true
+              },
+              {
+                "label": "Last Name",
+                "name": "last_name",
+                "type": "text",
+                "required": true
+              },
+              {
+                "label": "Email",
+                "name": "email",
+                "type": "email",
+                "required": true
+              },
+              {
+                "label": "Message",
+                "name": "message",
+                "type": "textarea",
+                "required": true
+              }
+            ],
+            "submitLabel": "Send",
+            "successMessage": "Thank you!"
+          }
+        }
+      ]
+    },
+    {
+      "path": "/dcase-materials",
+      "title": "DCASE Materials",
+      "status": "published",
+      "seo": {
+        "title": "Lawrence Tome: King of the River"
+      },
+      "blocks": [
+        {
+          "type": "rich-text",
+          "props": {
+            "body": "<h3>The new year brings many new opportunities.<br>One such opportunity is Siren Island created by Serena JV Elston</h3><p><a href=\"/media/s-benjamin-kinsinger-siren-island-statement-of-commitment.pdf\">Letter of Intent from Serena JV Elston</a></p><p><a href=\"/media/s-benjamin-kinsinger-urban-rivers-statement-of-commitment.pdf\">Letter of Intent from Urban Rivers</a></p>"
+          },
+          "variant": "narrow"
+        },
+        {
+          "type": "x-photo-set",
+          "props": {
+            "title": "",
+            "date": "",
+            "credit": "",
+            "captionPosition": "above",
+            "columns": 3,
+            "images": [
+              {
+                "image": {
+                  "src": "/media/ffd9d48c-bbc034f7-39ab-4132-9156-6f0dfe9edf0a.jpeg",
+                  "alt": "",
+                  "width": 2233,
+                  "height": 1496
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/60482721-img-0081.jpeg",
+                  "alt": "",
+                  "width": 2044,
+                  "height": 1362
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/d86698e4-img-0080.jpeg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1932
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/e16e4873-9a405b674c32e81e3c7f952f4a808ed2.jpg",
+                  "alt": "",
+                  "width": 1776,
+                  "height": 1184
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/3bfc2a59-07-siren-island-process.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1932
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/9d4fa3a3-000087640005.jpg",
+                  "alt": "",
+                  "width": 2500,
+                  "height": 1831
+                }
+              },
+              {
+                "image": {
+                  "src": "/media/33ff0b81-176140837-10157603021301059-1528909357714825335-n.jpg",
+                  "alt": "",
+                  "width": 1544,
+                  "height": 1024
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "redirects": []
+}

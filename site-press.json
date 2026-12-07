@@ -1,0 +1,8 @@
+{
+  "source": "https://lawrencetome.com",
+  "platform": "squarespace-7.1",
+  "core": "0.2.0",
+  "corePatches": ["site-ext"],
+  "built": "by hand from the site-press template (no site-press job)",
+  "capturedAt": "2026-12-06"
+}
