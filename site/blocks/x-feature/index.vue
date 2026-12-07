@@ -45,7 +45,7 @@ defineProps({ content: { type: Object, required: true }, variant: { type: String
 .ft__heading { margin: 0 0 0.5em; white-space: pre-line; line-height: 1.35; }
 .ft__heading--sub { margin-top: -0.1em; }
 .ft__body { font-size: 0.9em; line-height: 1.85; }
-.ft__body :deep(p) { margin-bottom: 0.55em; }
+.ft__body :deep(p) { margin-bottom: 1em; }
 .ft__button { margin-top: 1.2rem; }
 .ft__img { display: block; width: 100%; height: auto; }
 /* The volunteer photo's soft "arched square": wide horizontal radii, short vertical ones. */
@@ -56,10 +56,25 @@ defineProps({ content: { type: Object, required: true }, variant: { type: String
 .ft--asp-square .ft__img { aspect-ratio: 1; object-fit: cover; }
 .ft--asp-wide .ft__img { aspect-ratio: 2 / 1; object-fit: cover; }
 
+/* panel: the photo fills its half of the section edge to edge, top to
+   bottom (the About page). theme.css drops the section's own padding for
+   this shape, so the text column carries it instead. Declared after the
+   rules above so it wins at equal specificity. */
+.ft--panel { grid-template-columns: 1fr 1fr; align-items: stretch; }
+.ft.ft--panel .ft__media { grid-column: 1; grid-row: 1; position: relative; min-height: clamp(360px, 45vw, 1000px); width: auto; justify-self: stretch; }
+.ft.ft--panel .ft__text { grid-column: 2; grid-row: 1; align-self: start; max-width: 36rem; padding: var(--sp-section-pad) var(--sp-gutter) var(--sp-section-pad) clamp(12px, 1vw, 24px); }
+.ft.ft--panel.ft--img-right .ft__media { grid-column: 2; }
+.ft.ft--panel.ft--img-right .ft__text { grid-column: 1; justify-self: end; padding: var(--sp-section-pad) clamp(12px, 1vw, 24px) var(--sp-section-pad) var(--sp-gutter); }
+.ft--panel .ft__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ft--panel .ft__body { font-size: max(0.85em, 17px); }
+
 @media (max-width: 767px) {
   .ft { grid-template-columns: var(--sp-gutter) 1fr var(--sp-gutter); row-gap: 2rem; }
   .ft__text, .ft--img-left .ft__text, .ft--no-img .ft__text { grid-column: 2; grid-row: 1; padding: 0; }
   .ft__media, .ft--img-left .ft__media { grid-column: 2; grid-row: 2; }
   .ft--bleed .ft__media, .ft--bleed.ft--img-left .ft__media, .ft--bleed.ft--img-right .ft__media { grid-column: 1 / -1; }
+  .ft.ft--panel .ft__media, .ft.ft--panel.ft--img-right .ft__media { grid-column: 1 / -1; grid-row: 1; min-height: 0; }
+  .ft--panel .ft__img { position: static; height: auto; }
+  .ft.ft--panel .ft__text, .ft.ft--panel.ft--img-right .ft__text { grid-column: 2; grid-row: 2; justify-self: stretch; max-width: none; padding: 0 0 calc(var(--sp-section-pad) * 0.6); }
 }
 </style>

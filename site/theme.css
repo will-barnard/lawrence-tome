@@ -156,3 +156,6 @@ body { font-weight: 300; }
 .sp-site .sp-block--x-river-hero,
 .sp-site .sp-block--x-coord-marquee { padding: 0; }
 .sp-site .sp-block--x-coord-marquee { padding: clamp(8px, 1.5vw, 28px) 0; }
+
+/* x-feature "panel" fills the section edge to edge; its text column pads itself. */
+.sp-site .sp-section:has(> .ft--panel) { padding-top: 0; padding-bottom: 0; }

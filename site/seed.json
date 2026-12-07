@@ -2895,7 +2895,7 @@
             "_style": {
               "bg": "#ffffff",
               "color": "#aec0ab",
-              "align": "center"
+              "align": "left"
             }
           }
         },
@@ -2904,7 +2904,7 @@
           "props": {
             "heading": "",
             "subheading": "",
-            "body": "<p>Lawrence Tome never</p><p>Falls. His hands have never felt</p><p>Earth except to touch</p><p><br></p><p>When startled, Lawrence Tome dissolves into a puddle of tears.</p><p>Lawrence Tome rests at the bottom of hollowtop lake in the tobacco root mountains outside of Pony Montana. Many fishermen have felt the water stir as somber melodies float up from the depths breaking the surface, reaching toward the stars.</p><p>A man known by most as Flint Michigan claimed to have Lawrence Tome on his line for 17 hours, 46 minutes, and 22 seconds. Repeatedly pulled into the water, Flint nearly drowned keeping hold of his rod. When he finally pulled in the line, there was a treasure map at the end of his hook.</p><p>Lawrence Tome was born and raised in a Norman Rockwell painting.</p><p>Lawrence Tome is the King of the River.</p>",
+            "body": "<p>Lawrence Tome never</p><p>Falls. His hands have never felt</p><p>Earth except to touch</p><p><br></p><p><br></p><p>When startled, Lawrence Tome dissolves into a puddle of tears.</p><p>Lawrence Tome rests at the bottom of hollowtop lake in the tobacco root mountains outside of Pony Montana. Many fishermen have felt the water stir as somber melodies float up from the depths breaking the surface, reaching toward the stars.</p><p>A man known by most as Flint Michigan claimed to have Lawrence Tome on his line for 17 hours, 46 minutes, and 22 seconds. Repeatedly pulled into the water, Flint nearly drowned keeping hold of his rod. When he finally pulled in the line, there was a treasure map at the end of his hook.</p><p>Lawrence Tome was born and raised in a Norman Rockwell painting.</p><p>Lawrence Tome is the King of the River.</p>",
             "button": {
               "label": "",
               "href": ""
@@ -2916,7 +2916,7 @@
               "height": 3438
             },
             "imageSide": "left",
-            "imageShape": "plain",
+            "imageShape": "panel",
             "imageWidth": "half",
             "divider": "none",
             "imageAspect": "natural"
